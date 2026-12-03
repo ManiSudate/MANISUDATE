@@ -1,6 +1,6 @@
 package it.edu.cannizzaro.quartab25.catalogo;
 import java.util.Scanner;
-import javafx.application.Application;
+import javafx.applications.Application;
 import javafx.geometry.Pos;
 import javafx.scene.control.*;
 import javafx.scene.layout.BorderPane;
